@@ -77,7 +77,8 @@
         "vurguBg": "var(--mx-site-primary, #2563eb)",
         "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
         "logoH": "44px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)"
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "logoimg": ""
       },
       "version": "1.0.0",
       "icon": "view_week",
@@ -930,7 +931,7 @@
       "id": "k8in01",
       "desing": {
         "img": "emlak-ilan-cephe.webp",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "name": {
           "tr": "Anka Gayrimenkul",
           "en": "Anka Gayrimenkul",
@@ -1678,7 +1679,7 @@
       "name": "Değer Brutal — kalın çerçeve, sert gölge, renkli başlık bandı",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -1999,7 +2000,7 @@
       "local": "body",
       "desing": {
         "img": "emlak-ilan-salon.webp",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "name": {
           "tr": "Deniz manzaralı 3+1 daire — Kadıköy",
           "en": "3+1 apartment with sea view — Kadikoy",
@@ -2162,7 +2163,30 @@
           "tr": "{i} / {n}",
           "en": "{i} / {n}",
           "ar": "{i} من {n}"
-        }
+        },
+        "columns": {
+          "d": 3,
+          "t": 3,
+          "m": 2
+        },
+        "cats": [
+          {
+            "id": "ic",
+            "name": {
+              "tr": "İç mekân",
+              "en": "Interior",
+              "ar": "الداخل"
+            }
+          },
+          {
+            "id": "dis",
+            "name": {
+              "tr": "Dış mekân",
+              "en": "Exterior",
+              "ar": "الخارج"
+            }
+          }
+        ]
       },
       "data": [
         {
@@ -3071,7 +3095,30 @@
           "tr": "{i} / {n}",
           "en": "{i} / {n}",
           "ar": "{i} من {n}"
-        }
+        },
+        "columns": {
+          "d": 3,
+          "t": 3,
+          "m": 2
+        },
+        "cats": [
+          {
+            "id": "devam",
+            "name": {
+              "tr": "Devam eden",
+              "en": "Ongoing",
+              "ar": "قيد الإنجاز"
+            }
+          },
+          {
+            "id": "tamam",
+            "name": {
+              "tr": "Tamamlanan",
+              "en": "Completed",
+              "ar": "منجزة"
+            }
+          }
+        ]
       },
       "data": [
         {
