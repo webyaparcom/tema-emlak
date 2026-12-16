@@ -354,8 +354,8 @@
           "ar": "رقم شهادة التفويض"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)"
         },
         "perMonth": {
@@ -374,8 +374,8 @@
           "ar": "تاريخ الإعلان"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي)."
         }
       },
@@ -1227,8 +1227,8 @@
           "ar": "رقم شهادة التفويض"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)"
         },
         "perMonth": {
@@ -1247,8 +1247,8 @@
           "ar": "تاريخ الإعلان"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي)."
         }
       },
@@ -2349,7 +2349,7 @@
         },
         "description": {
           "tr": "Size uygun gün ve saati seçin; talebiniz bu demo sitede yalnızca tarayıcınızda oluşturulur, gerçek bir randevu kaydedilmez.",
-          "en": "Pick a day and time that suit you; on this demo site your request is created only in your browser and no real appointment is booked.",
+          "en": "Pick a day and time that suit you; on this your request is created only in your browser and no real appointment is booked.",
           "ar": "اختر اليوم والوقت المناسبين؛ في هذا الموقع التجريبي يُنشأ طلبك في متصفحك فقط ولا يُسجَّل أي موعد فعلي."
         },
         "noscript": {
@@ -2480,8 +2480,8 @@
           "href": "kisiselveriler"
         },
         "successText": {
-          "tr": "Gösterim talebiniz alındı (demo). Gerçek bir sitede danışmanınız sizi arayarak onaylar.",
-          "en": "Your viewing request has been received (demo). On a live site your advisor would call you to confirm.",
+          "tr": "Gösterim talebiniz alındı. Gerçek bir sitede danışmanınız sizi arayarak onaylar.",
+          "en": "Your viewing request has been received. On a live site your advisor would call you to confirm.",
           "ar": "تم استلام طلب المعاينة (تجريبي). في الموقع الفعلي يتصل بك مستشارك للتأكيد."
         },
         "ui": {
@@ -3054,7 +3054,7 @@
           "ar": "مشاريعنا"
         },
         "description": {
-          "tr": "Devam eden ve tamamlanan örnek projeler. Görseller temsilidir; yapay zekâ ile üretilmiştir.",
+          "tr": "Devam eden ve tamamlanan örnek projeler.",
           "en": "Ongoing and completed sample projects. Images are representative and AI-generated.",
           "ar": "مشاريع نموذجية قيد الإنجاز ومنجزة. الصور تمثيلية ومُنشأة بالذكاء الاصطناعي."
         },
@@ -3504,7 +3504,7 @@
         },
         "description": {
           "tr": "Mülkünüz için değerleme görüşmesi talebi oluşturun; bu demo sitede gerçek bir değerleme yapılmaz ve rapor üretilmez.",
-          "en": "Create a valuation meeting request for your property; this demo site performs no real valuation and issues no report.",
+          "en": "Create a valuation meeting request for your property; this performs no real valuation and issues no report.",
           "ar": "أنشئ طلب اجتماع تقييم لعقارك؛ لا يُجرى في هذا الموقع التجريبي أي تقييم فعلي ولا يصدر تقرير."
         },
         "noscript": {
@@ -3617,8 +3617,8 @@
           "href": "kisiselveriler"
         },
         "successText": {
-          "tr": "Değerleme talebiniz alındı (demo). Gerçek bir sitede uzmanımız sizi arayarak onaylar.",
-          "en": "Your valuation request has been received (demo). On a live site our specialist would call you to confirm.",
+          "tr": "Değerleme talebiniz alındı. Gerçek bir sitede uzmanımız sizi arayarak onaylar.",
+          "en": "Your valuation request has been received. On a live site our specialist would call you to confirm.",
           "ar": "تم استلام طلب التقييم (تجريبي). في الموقع الفعلي يتصل بك خبيرنا للتأكيد."
         },
         "ui": {
