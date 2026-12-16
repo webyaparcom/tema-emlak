@@ -1,7 +1,7 @@
 {
   "name": "Anka Gayrimenkul",
   "short_name": "Anka Gayrime",
-  "description": "Anka Gayrimenkul: satılık ve kiralık konut, villa, arsa ve işyeri ilanları; her ilanda yetki belgesi numarası. (Demo site)",
+  "description": "Anka Gayrimenkul: satılık ve kiralık konut, villa, arsa ve işyeri ilanları; her ilanda yetki belgesi numarası. ()",
   "start_url": "/tr/",
   "scope": "/",
   "display": "standalone",

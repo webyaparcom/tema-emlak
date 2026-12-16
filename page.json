@@ -35,7 +35,7 @@
         "ar": "المشاريع"
       },
       "description": {
-        "tr": "Devam eden ve tamamlanan örnek projeler; görseller temsilidir.",
+        "tr": "",
         "en": "Ongoing and completed sample projects; images are representative.",
         "ar": "مشاريع نموذجية قيد الإنجاز ومنجزة؛ الصور تمثيلية."
       },
@@ -88,8 +88,8 @@
         "ar": "التقييم"
       },
       "description": {
-        "tr": "Mülkünüz için değerleme görüşmesi talebi (demo).",
-        "en": "A valuation meeting request for your property (demo).",
+        "tr": "Mülkünüz için değerleme görüşmesi talebi.",
+        "en": "A valuation meeting request for your property.",
         "ar": "طلب اجتماع تقييم لعقارك (تجريبي)."
       },
       "path": "degerleme",
